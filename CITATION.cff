@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying manuscript."
+type: software
+title: "HEV-MIX-TS-SAC research implementation"
+authors:
+  - family-names: "Shao"
+    given-names: "Yifei"
+  - family-names: "Yang"
+    given-names: "Jing"
+  - family-names: "Wang"
+    given-names: "Qinglai"
+  - family-names: "Lian"
+    given-names: "Xiaoyu"
+preferred-citation:
+  type: unpublished
+  title: "Hybrid electric vehicle energy management with feedback on infeasible control requests and two-stage training"
+  year: 2026
+  authors:
+    - family-names: "Shao"
+      given-names: "Yifei"
+    - family-names: "Yang"
+      given-names: "Jing"
+    - family-names: "Wang"
+      given-names: "Qinglai"
+    - family-names: "Lian"
+      given-names: "Xiaoyu"
